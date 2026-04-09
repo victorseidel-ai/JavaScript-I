@@ -8,8 +8,8 @@ const precosLivros = [
         preco: 150
     },
 {
-    titulo: "O Hobbit",
-    preco: 200},
+    titulo: "Turma do Baralho",
+    preco: 12},
 { 
     titulo: "As Artes do Clash",
     preco: 15.99}, 
@@ -17,8 +17,8 @@ const precosLivros = [
     titulo: "Maze Runner",
     preco: 130}, 
 {
-    titulo: "Turma do Baralho", 
-    preco: 12}
+    titulo: "O Hobbit", 
+    preco: 200}
 ];
 
 module.exports = precosLivros;
